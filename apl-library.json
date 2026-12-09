@@ -1,20 +1,20 @@
 {
-  "name": "interchange",
-  "package": "interchange",
-  "version": "1.0.0",
-  "title": "مكتبة interchange — مكتبة interchange للغة APL للغة APL",
-  "description": "مكتبة interchange للغة APL. كلمات عربية للغة APL تلف حزمة interchange.",
-  "entry": "interchange_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "interchange"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "interchange"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-interchange"
+ "name": "interchange",
+ "package": "interchange",
+ "version": "1.0.0",
+ "title": "مكتبة interchange للغة APL",
+ "description": "مكتبة interchange للغة APL. كلمات عربية للغة APL تلف حزمة interchange.",
+ "entry": "interchange_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "interchange"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "interchange"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-interchange"
 }
