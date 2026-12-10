@@ -3,7 +3,7 @@
  "package": "interchange",
  "version": "1.0.0",
  "title": "مكتبة interchange للغة APL",
- "description": "مكتبة interchange للغة APL. كلمات عربية للغة APL تلف حزمة interchange.",
+ "description": "أنواع بيانات وصيغ تبادل موحّدة بأسماء عربية: المعاملات وأدوارها وقيمها.",
  "entry": "interchange_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
